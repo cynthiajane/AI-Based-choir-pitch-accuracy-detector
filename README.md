@@ -145,7 +145,7 @@ However, its performance on real human vocal recordings has not yet been establi
 
 ## Team
 
-- Preethika Munaganti
 - Cynthia Jane
+- Preethika Munaganti
 - Jeslyn Sara Manu
 - Tejaskumar SH
